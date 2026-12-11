@@ -1,0 +1,12 @@
+baseline_cruise_fuel_kg: 16317.8
+Mass at top of climb  ∓5 t: -4.50% / +5.01%
+Mach  ∓0.02: +0.09% / +0.70%
+Cruise level  ∓2,000 ft: +1.31% / +0.11%
+Temperature  ∓5 K: -0.23% / +0.22%
+ψ1 (efficiency constant)  ±5%: -4.40% / +4.83%
+ψ2 (best lift-coefficient constant)  ±5%: +0.88% / -0.46%
+ψ4 (optimum Mach number)  ±0.02: +0.55% / +0.56%
+No step climbs (FL330 throughout): +0.26% / +0.26%
+1 integration step per leg (not 10): +0.58% / +0.58%
+psi1 in Table 2: 0.1520
+psi1 that reproduces the OFP cruise fuel: 0.1653 (+8.8%)

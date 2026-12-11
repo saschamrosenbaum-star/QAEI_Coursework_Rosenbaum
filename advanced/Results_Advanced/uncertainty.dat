@@ -1,0 +1,45 @@
+MONTE CARLO over the advanced-method inputs (2000 samples, independent inputs)
+
+Input distributions (assumptions; see chain_advanced.py):
+  psi1 scale                 uniform 0.95-1.05
+  eastbound wind factor      uniform 0-3 (x mirrored plan winds)
+  NOx correlation error      lognormal, sigma 0.1
+  NOx humidity               uniform 0-0.03
+  MEEM enrichment factor     uniform 1.0-1.2
+  MEEM vs full method        lognormal, sigma 0.15
+  EEDB nvPM measurement      lognormal, sigma 0.13
+
+output                                      central        basic         mean           P5       median          P95    CV %
+Annual cruise fuel (kg)                   1.167e+07    1.057e+07    1.163e+07    1.115e+07    1.162e+07    1.216e+07     2.8
+Annual NOx (kg)                            1.55e+05    1.466e+05    1.603e+05    1.339e+05    1.592e+05    1.896e+05    10.6
+Annual nvPM number (#)                    1.665e+21    1.546e+21    1.706e+21    1.128e+21    1.671e+21    2.411e+21    23.7
+Mortalities per year                          3.114        2.945        3.221        2.691        3.199        3.809    10.6
+Climate impact incl. contrails (tCO2e)    4.082e+04    3.704e+04    4.088e+04    3.888e+04    4.085e+04    4.307e+04     3.2
+Cost climate (USD)                        9.226e+06    8.372e+06     9.24e+06    8.786e+06    9.232e+06    9.735e+06     3.2
+Cost air quality (USD)                    5.302e+07    5.014e+07    5.483e+07    4.581e+07    5.447e+07    6.484e+07    10.6
+Cost total (USD)                          6.225e+07    5.851e+07    6.407e+07    5.466e+07    6.378e+07    7.449e+07     9.4
+
+Share of the variance of each output explained by each input (squared standardised regression
+coefficient of log output on the inputs; the last column is the total R^2, near 1 = additive-log model holds):
+output                                   psi1_scale  east_wind_f    nox_scale     humidity   enrichment  nvpm_method  nvpm_meas_s     R^2
+Annual cruise fuel (kg)                       0.934        0.057        0.000        0.000        0.000        0.000        0.000   0.991
+Annual NOx (kg)                               0.064        0.004        0.896        0.023        0.000        0.000        0.000   0.987
+Annual nvPM number (#)                        0.013        0.001        0.000        0.000        0.316        0.400        0.300   1.029
+Mortalities per year                          0.064        0.004        0.896        0.023        0.000        0.000        0.000   0.987
+Climate impact incl. contrails (tCO2e)        0.742        0.046        0.183        0.005        0.000        0.000        0.000   0.975
+Cost climate (USD)                            0.742        0.046        0.183        0.005        0.000        0.000        0.000   0.975
+Cost air quality (USD)                        0.064        0.004        0.896        0.023        0.000        0.000        0.000   0.987
+Cost total (USD)                              0.082        0.005        0.876        0.023        0.000        0.000        0.000   0.987
+
+One input at a time (others central), total cost USD at the input's 5th and 95th percentile:
+  Poll-Schumann efficiency constant ψ1 (±5%)             64,962,446    59,751,504
+  Eastbound winds (0-3 × mirrored plan winds)            62,748,539    61,413,103
+  NOx correlation error (σ 10%)                          54,021,585    71,944,690
+  NOx humidity term (0-0.03)                             65,232,588    62,400,913
+  MEEM enrichment factor (1.0-1.2)                       62,247,772    62,247,772
+  MEEM vs full method (σ 15%)                            62,247,772    62,247,772
+  EEDB nvPM measurement (σ 13%)                          62,247,772    62,247,772
+  (scenario) start mass 82-90.9 t                        57,393,926    62,247,772
+
+The nvPM inputs (enrichment, method, measurement) change only the nvPM inventory: nvPM is not an input of the cost.
+Systematic choices not sampled here: the stand-in engine, the GEOS-Chem linear scaling, the health coefficients, VSL and SCC.

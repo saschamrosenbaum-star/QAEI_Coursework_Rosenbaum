@@ -1,0 +1,10 @@
+cruise_fuel_kg_per_flight: 16317.824445079406
+pycycle_cycle_fuel_kg_per_flight: 15753.923971942973
+ei_nox_mean_g_per_kg: 13.287307461430265
+nox_kg_per_flight: 216.81995050341277
+nox_kg_per_flight_humidity0: 229.3979493331094
+nox_t_per_year_all_westbound: 158.27856386749133
+t3_K_min: 704.2315976107076
+t3_K_max: 720.7668299821432
+p3_kPa_min: 1093.4208497939558
+p3_kPa_max: 1273.602185817773

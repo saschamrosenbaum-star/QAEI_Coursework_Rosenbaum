@@ -1,0 +1,31 @@
+quantity                                               basic        advanced   change %
+Cruise fuel per flight (kg)                            14479           15991      +10.4
+Annual cruise fuel (kg)                            1.057e+07      1.1673e+07      +10.4
+Annual CO2 (kg)                                   3.3401e+07      3.6888e+07      +10.4
+Cruise EI NOx (g/kg)                                  13.867          13.279       -4.2
+Annual NOx as NO2 (kg)                            1.4658e+05      1.5501e+05       +5.8
+Cruise EI nvPM number (#/kg)                      1.4624e+14      1.4265e+14       -2.5
+Annual nvPM number (#)                            1.5457e+21      1.6652e+21       +7.7
+Change in global ozone burden (Tg)                0.00035945      0.00038014       +5.8
+Pop-weighted surface O3 change (pptv)               0.040592        0.042929       +5.8
+Pop-weighted surface PM2.5 change (ng/m3)          0.0041907        0.004432       +5.8
+Ozone mortalities per year                            1.3891           1.469       +5.8
+PM2.5 mortalities per year                            1.5558          1.6454       +5.8
+Climate impact CO2 (tCO2e)                             33401           36888      +10.4
+Climate impact NOx (tCO2e)                            5087.4          5380.3       +5.8
+Climate impact contrails (tCO2e)                     -1444.2         -1444.2       +0.0
+Climate impact total incl. contrails (tCO2e)           37044           40824      +10.2
+Cost CO2 (USD)                                    7.5486e+06      8.3367e+06      +10.4
+Cost NOx (USD)                                    1.1498e+06      1.2159e+06       +5.8
+Cost contrails (USD)                             -3.2639e+05     -3.2639e+05       +0.0
+Cost ozone deaths (USD)                           2.3649e+07       2.501e+07       +5.8
+Cost PM2.5 deaths (USD)                           2.6487e+07      2.8012e+07       +5.8
+Cost climate (USD)                                 8.372e+06      9.2263e+06      +10.2
+Cost air quality (USD)                            5.0136e+07      5.3022e+07       +5.8
+Cost total (USD)                                  5.8508e+07      6.2248e+07       +6.4
+Cost total (GBP)                                  4.5709e+07      4.8631e+07       +6.4
+Climate share of cost (%)                             14.309          14.822       +3.6
+Cost per ASK (USD)                                  0.074244         0.07899       +6.4
+
+Advanced = Poll-Schumann fuel on the SimBrief route (half westbound, half eastbound with mirrored winds), pyCycle P3/T3 + GasTurb NOx, MEEM nvPM.
+Contrail forcing, GEOS-Chem response, health and valuation are the same inputs and functions as the basic method.

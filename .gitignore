@@ -1,0 +1,10 @@
+# coursework input data (supplied by the module, large)
+GC_Output/
+ATLANTIC.nc
+drive-download-*/
+# my scratch and duplicate copies
+Claude outputs/
+main_advanced-1.py
+__pycache__/
+*.pyc
+.DS_Store

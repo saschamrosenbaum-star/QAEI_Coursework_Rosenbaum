@@ -1,0 +1,16 @@
+basic_cruise_fuel_kg: 14479.370440716591
+basic_distance_km: 5240.37664731001
+advanced_cruise_fuel_kg: 16317.824445079415
+advanced_ground_distance_km: 5057.812
+advanced_air_distance_km: 5174.436149513411
+advanced_cruise_time_h: 6.316666666666666
+advanced_mean_L_over_D: 18.379679328513483
+advanced_mean_fuel_flow_kg_s: 0.7175824294230174
+ofp_cruise_fuel_kg: 15100.0
+ofp_trip_fuel_kg_incl_climb_descent: 17825.0
+advanced_cruise_fuel_at_basic_start_mass_kg: 15058.463679223758
+advanced_vs_basic_pct: 12.697057595770978
+advanced_vs_ofp_pct: 8.065062550194813
+basic_annual_cruise_fuel_kg: 10569940.421723112
+advanced_annual_cruise_fuel_kg_all_westbound: 11912011.844907973
+mass_toc_kg: 90900.0

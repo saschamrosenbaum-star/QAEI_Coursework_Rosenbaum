@@ -1,0 +1,14 @@
+env_benefit_total_USD: 2564264.5728889257
+env_benefit_climate_USD: 57487.926440585405
+env_benefit_air_quality_USD: 2506776.646448344
+deaths_avoided_per_year: 0.14724433365211453
+co2e_avoided_t: 254.3713559317912
+extra_fuel_cost_USD: 12185872.91339614
+net_benefit_USD: -9621608.340507215
+net_benefit_per_ASK_USD: -0.012209421623173119
+BAU_env_cost_per_ASK_USD: 0.07424362462412658
+SAF_env_cost_per_ASK_USD: 0.07098967931521616
+BAU_env_plus_fuel_per_ASK_USD: 0.08970699155621012
+SAF_env_plus_fuel_per_ASK_USD: 0.10191641317938323
+extra_fuel_cost_per_tCO2e_avoided_USD: 47905.837780979324
+break_even_fuel_price_factor: 1.210429288990039
